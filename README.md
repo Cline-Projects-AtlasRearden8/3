@@ -4,14 +4,28 @@ A substantive beginner manual for indie KDP authors managing Amazon Ads, using f
 
 ## Usage
 
-Step-by-step guide to using free local AI tools for KDP ad optimization:
+Run the handbook commands below (no API keys required, runs locally with Ollama):
 
-1. Install Ollama: https://ollama.ai
-2. Pull a model: `ollama pull llama2`
-3. Run the handbook: `python kdp_handbook.py --search "your book topic"`
-4. Generate keywords: `python kdp_handbook.py --search "cozy mystery"`
-5. Optimize bids: `python kdp_handbook.py --bids 0.30 0.45 0.25 --performance 100 2 5 80 1 3`
-6. Generate performance report: `python kdp_handbook.py --report --data ads_data.json`
+```bash
+# 1. Install Ollama
+#    Visit: https://ollama.ai
+
+# 2. Pull a model
+ollama pull llama2
+
+# 3. Run the handbook with a book topic
+python kdp_handbook.py --search "your book topic"
+
+# 4. Generate keywords for your book topic
+python kdp_handbook.py --search "cozy mystery"
+
+# 5. Optimize bids with performance data
+#    Format: python kdp_handbook.py --bids 0.30 0.45 0.25 --performance 100 2 5 80 1 3
+#    (clicks and sales and spend per keyword, same order as bids)
+
+# 6. Generate a performance report
+python kdp_handbook.py --report --data ads_data.json
+```
 
 No API keys or subscriptions required. Runs entirely on your own machine with Ollama.
 
